@@ -1,12 +1,12 @@
 1. Build DAMS Manager Application
 
-    Clone this repo:
+    Clone this repo
 
     ``` sh
     git clone git@github.com:ucsdlib/damsmanager.git
     ```
 
-    Setup Ant build.properties
+    Setup ant build.properties
 
     ``` sh
     catalina.home=/pub/tomcat
@@ -21,13 +21,13 @@
 
 2. Environment
 
-    Create a directory to hold DAMS Manager config and files:
+    Create a directory to hold DAMS Manager config and files
 
     ```
     DAMSMANAGER_HOME=/pub/damsmanager
     ```
 
-    Copy conf/damsmanager.properties from source codes to this directory and edit to match your local settings:
+    Copy conf/damsmanager.properties from source codes to this directory and edit the following properties to match your local settings
 
     ```
     xdre.clusterHostName=http://gimili.ucsd.edu:8080    
@@ -42,17 +42,15 @@
 
 3. Tomcat
 
-    Download Tomcat 7
+    Download Tomcat 7 from http://tomcat.apache.org/download-70.cgi
 
-    http://tomcat.apache.org/download-70.cgi
-
-    Edit Tomcat conf/server.xml and add to the GlobalNamingResources:
+    Edit Tomcat conf/server.xml and add to the GlobalNamingResources
 
     ``` xml
     <Environment name="damsmanager/home" value="/pub/damsmanager" type="java.lang.String"/>
     ``` 
  
-    Edit Tomcat conf/server.xml to configure Realm in Service/Engine for LDAP authorization or other organizational methods:
+    Edit Tomcat conf/server.xml to configure Realm in Service/Engine for LDAP authorization or other organizational methods
 
     ``` xml
      <Realm className="org.apache.catalina.realm.JNDIRealm" debug="99"
