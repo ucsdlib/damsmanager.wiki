@@ -1,0 +1,70 @@
+1. Build DAMS Manager Application
+
+    Clone this repo:
+
+    ``` sh
+    git clone git@github.com:ucsdlib/damsmanager.git
+    ```
+
+    Setup Ant build.properties
+
+    ``` sh
+    catalina.home=/pub/tomcat
+    deploy.home=${catalina.home}/webapps
+    ```
+
+    Build damsmanager.war and deploy to tomcat
+
+    ``` sh
+    ant clean webapp local-deploy
+    ```
+
+2. Environment
+
+    Create a directory to hold DAMS Manager config and files:
+
+    ```
+    DAMSMANAGER_HOME=/pub/damsmanager
+    ```
+
+    Copy conf/damsmanager.properties from source codes to this directory and edit to match your local settings:
+
+    ```
+    xdre.clusterHostName=http://gimili.ucsd.edu:8080    
+    xdre.damsStorageURL=http://gimili.ucsd.edu/dams/api    
+    xdre.staging=/pub/data1/dams_staging    
+    xdre.tmpFileDir=/tmp    
+    xdre.solrBase=http://gimili.ucsd.edu:8080/solr/blacklight    
+    xdre.defaultDerivatives=2,3,4,5,6    
+    xdre.ark.urlBase=http://library.ucsd.edu/ark:    
+    xdre.ark.orgCode=20775    
+    ```
+
+3. Tomcat
+
+    Download Tomcat 7
+
+    http://tomcat.apache.org/download-70.cgi
+
+    Edit Tomcat conf/server.xml and add to the GlobalNamingResources:
+
+    ``` xml
+    <Environment name="damsmanager/home" value="/pub/damsmanager" type="java.lang.String"/>
+    ``` 
+ 
+    Edit Tomcat conf/server.xml to configure Realm in Service/Engine for LDAP authorization or other organizational methods:
+
+    ``` xml
+     <Realm className="org.apache.catalina.realm.JNDIRealm" debug="99"
+        connectionName="xxxxx@ad.ucsd.edu" connectionPassword="xxxxxxxx"
+        connectionURL="ldaps://ldap.ad.ucsd.edu:636" referrals="follow"
+        userBase="OU=Users,OU=University Library,DC=AD,DC=UCSD,DC=EDU"
+        userSearch="(sAMAccountName={0})" userSubtree="true"
+        roleBase="OU=Groups,OU=University Library,DC=AD,DC=UCSD,DC=EDU"
+        roleName="CN" userRoleName="memberOf" roleSearch="(member={0})"/>
+    ``` 
+
+    Start Tomcat.
+
+
+
