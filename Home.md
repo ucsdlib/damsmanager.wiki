@@ -1,1 +1,2 @@
-Welcome to the damsmanager wiki!
+DAMS Manager:
+* [Setup](/ucsdlib/damsmanager/wiki/Setup)
