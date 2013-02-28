@@ -38,6 +38,7 @@
     xdre.defaultDerivatives=2,3,4,5,6    
     xdre.ark.urlBase=http://library.ucsd.edu/ark:    
     xdre.ark.orgCode=20775    
+    mail.support=dams-support@ucsd.edu       
     ```
 
 3. Tomcat
