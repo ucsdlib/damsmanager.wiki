@@ -33,7 +33,7 @@
     xdre.clusterHostName=http://gimili.ucsd.edu:8080    
     xdre.damsStorageURL=http://gimili.ucsd.edu/dams/api    
     xdre.staging=/pub/data1/dams_staging    
-    xdre.tmpFileDir=/tmp    
+    xdre.tmpFileDir=/pub/damsmanager    
     xdre.solrBase=http://gimili.ucsd.edu:8080/solr/blacklight    
     xdre.defaultDerivatives=2,3,4,5,6    
     xdre.ark.urlBase=http://library.ucsd.edu/ark:    
