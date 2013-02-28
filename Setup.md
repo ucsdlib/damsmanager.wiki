@@ -50,7 +50,7 @@
     <Environment name="damsmanager/home" value="/pub/damsmanager" type="java.lang.String"/>
     ``` 
  
-    Edit Tomcat conf/server.xml to configure Realm in Service/Engine for LDAP authorization or other organizational methods
+    Edit Tomcat conf/server.xml to configure Realm in Service/Engine for LDAP authorization or your organizational method
 
     ``` xml
      <Realm className="org.apache.catalina.realm.JNDIRealm" debug="99"
