@@ -15,4 +15,5 @@
 ### JavaScript tools
 * JQuery (MIT)
 * JSON2(Public Domain)
+* Debugobj/webdablog (GNU GPL v2)
 * HighChart JS (Non-commercial licenses/Commercial licenses, http://shop.highsoft.com/highcharts.html#non-commercial)
