@@ -1,7 +1,7 @@
 ### Apache 2 Licensed
 * Spring Framework, HttpClient, Commons, Jena, POI, JSON Simple, Log4J, Xerces, Tomcat
 
-### Other tools
+### Other Java tools
 * DOM4J http://sourceforge.net/p/dom4j/code/ci/a8d59d7348647ee21bcd65de40f61592f684061f/tree/LICENSE.txt
 * Jaxen (BSD)
 * SLF4J (MIT)
@@ -11,3 +11,8 @@
 * JDOM (Apache-style)
 * JSP (CDDL/GPL)
 * JSTL (CDDL/GNU)
+
+### JavaScript tools
+* JQuery (MIT)
+* JSON2(Public Domain)
+* HighChart JS (Non-commercial licenses/Commercial licenses, http://shop.highsoft.com/highcharts.html#non-commercial)
