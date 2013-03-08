@@ -14,6 +14,7 @@
 
 ### JavaScript tools
 * JQuery (MIT)
+* jQuery UI Datepicker (MIT/GPL)
 * JSON2(Public Domain)
 * Debugobj/webdablog (GNU GPL v2)
 * HighChart JS (Non-commercial licenses/Commercial licenses, http://shop.highsoft.com/highcharts.html#non-commercial)
