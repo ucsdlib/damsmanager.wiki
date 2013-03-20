@@ -35,7 +35,7 @@
     xdre.staging=/pub/data1/dams_staging    
     xdre.tmpFileDir=/pub/damsmanager    
     xdre.solrBase=http://gimili.ucsd.edu:8080/solr/blacklight    
-    xdre.defaultDerivatives=2,3,4,5,6    
+    xdre.defaultDerivatives=2,3,4,5,6,7    
     xdre.ark.urlBase=http://library.ucsd.edu/ark:    
     xdre.ark.orgCode=20775    
     mail.support=dams-support@ucsd.edu       
@@ -45,24 +45,22 @@
 
     Download Tomcat 7 from http://tomcat.apache.org/download-70.cgi
 
-    Create keystone mykeystore.jks for https connection with keytool and copy it to config/mykeystore.jks
+    Edit Tomcat conf/server.xml and add to the GlobalNamingResources
+
+    ``` xml
+    <Environment name="damsmanager/home" value="/pub/damsmanager" type="java.lang.String"/>
+    ```
+
+    Create keystone mykeystore.jks and Edit Tomcat conf/server.xml to enable the Connector for https access on port 8443:
 
     ```
     keytool -genkey -alias mydomain -keyalg RSA -keystore mykeystore.jks
     ```
 
-    Edit Tomcat conf/server.xml and add to the GlobalNamingResources
-
-    ``` xml
-    <Environment name="damsmanager/home" value="/pub/damsmanager" type="java.lang.String"/>
-    ``` 
-
-    Edit Tomcat conf/server.xml to enable https connection on port 8443:
-
     ``` xml
     <Connector port="8443" protocol="HTTP/1.1" SSLEnabled="true"
                maxThreads="150" scheme="https" secure="true"
-	       keystoreFile="conf/mykeystore.keystore" keystorepass="xxxxxx"
+	       keystoreFile="conf/mykeystore.jks" keystorePass="xxxxxx"
                clientAuth="false" sslProtocol="TLS" />
     ``` 
 
@@ -79,4 +77,3 @@
     ``` 
 
     Start Tomcat.
-
