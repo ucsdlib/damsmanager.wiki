@@ -45,7 +45,7 @@
 
     Download Tomcat 7 from http://tomcat.apache.org/download-70.cgi
 
-    Create keystone mykeystore.jks for https connection with keytool
+    Create keystone mykeystore.jks for https connection with keytool and copy it to config/mykeystore.jks
 
     ```
     keytool -genkey -alias mydomain -keyalg RSA -keystore mykeystore.jks
@@ -79,5 +79,4 @@
     ``` 
 
     Start Tomcat.
-
 
