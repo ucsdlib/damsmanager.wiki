@@ -51,7 +51,7 @@
     <Environment name="damsmanager/home" value="/pub/damsmanager" type="java.lang.String"/>
     ```
 
-    Create keystone mykeystore.jks and Edit Tomcat conf/server.xml to enable the Connector for https access on port 8443:
+    Create keystone mykeystore.jks, then edit Tomcat conf/server.xml to configure the Connector for https access with the keystore created:
 
     ```
     keytool -genkey -alias mydomain -keyalg RSA -keystore mykeystore.jks
