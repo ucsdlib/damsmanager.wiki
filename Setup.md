@@ -43,26 +43,28 @@
 
 3. Tomcat
 
-    Download Tomcat 7 from http://tomcat.apache.org/download-70.cgi
+    Download Tomcat 7 from http://tomcat.apache.org/download-70.cgi if you haven't installed it 
 
     Edit Tomcat conf/server.xml and add to the GlobalNamingResources
 
     ``` xml
     <Environment name="damsmanager/home" value="/pub/damsmanager" type="java.lang.String"/>
     ```
-
-    Create keystone mykeystore.jks, then edit Tomcat conf/server.xml to configure the Connector for https access with the keystore created:
-
-    ```
-    keytool -genkey -alias mydomain -keyalg RSA -keystore mykeystore.jks
-    ```
+    Enable SSL on port 8443, uncomment and update the SSL connector config if you haven't done it before:
 
     ``` xml
     <Connector port="8443" protocol="HTTP/1.1" SSLEnabled="true"
-               maxThreads="150" scheme="https" secure="true"
-	       keystoreFile="conf/mykeystore.jks" keystorePass="xxxxxx"
-               clientAuth="false" sslProtocol="TLS" />
-    ``` 
+        maxThreads="150" scheme="https" secure="true"
+        keystoreFile="conf/tomcat.keystore" keystorePass="XXXXXXXX"
+        clientAuth="false" sslProtocol="TLS" />
+
+    ```
+
+    Then generate a keystore in the tomcat/conf directory with Java keytool (Run the keytool and follow the prompt to enter the same password as the keystorePass parameter above, and answer the questions to create the keystore):
+
+    ``` sh
+    keytool -genkey -alias tomcat -keyalg RSA -keystore tomcat.keystore -validity 3650
+    ```
 
     Edit Tomcat conf/server.xml to configure the Realm for LDAP authorization or your organizational method
 
