@@ -30,8 +30,10 @@
     Copy conf/damsmanager.properties from source codes to this directory and edit the following properties to match your local settings
 
     ```
-    xdre.clusterHostName=http://gimili.ucsd.edu:8080    
-    xdre.damsStorageURL=http://gimili.ucsd.edu/dams/api    
+    xdre.clusterHostName=https://gimili.ucsd.edu:8443    
+    xdre.damsRepo=https://gimili.ucsd.edu:8443/dams/api    
+    xdre.damsRepo.user=lib-app-damspas    
+    xdre.damsRepo.pwd=xxxxxx        
     xdre.staging=/pub/data1/dams_staging    
     xdre.tmpFileDir=/pub/damsmanager    
     xdre.solrBase=http://gimili.ucsd.edu:8080/solr/blacklight    
