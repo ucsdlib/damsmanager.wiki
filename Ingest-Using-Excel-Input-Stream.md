@@ -5,7 +5,7 @@
 
 2. #### Potential Pre-Processing
     * For files already ingested previously, either re-ingest or ingested in DAMS3, the arks need to be provided in a column with column title "ARK", otherwise, new arks will be assigned for each object.
-    * For the 'Collection' column, it is preferable to use ARK in the collection column.  DOMM will enter (or replace the title name of the collection with) the collection's ARK. This ARK should have been created/minted with the collection level record.  But it should enter the collection's Title for now until the above feature is implemented.
+    * For the 'Collection' column, it is preferable to use ARK in the collection column.  DOMM will enter (or replace the title name of the collection with) the collection's ARK. This ARK should have been created/minted with the collection level record.  But it need to enter the collection's Title for now until the above feature is implemented.
 
 3. #### Ingest using DAMS Manager
     * Create a new folder (or use any existed empty folder) in the DAMS Staging area, then copy the Excel Input Stream source file to there. For example, \\darry.ucsd.edu\dams_staging\dmca\source\.
