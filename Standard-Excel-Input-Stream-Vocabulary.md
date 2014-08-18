@@ -10,12 +10,14 @@
 
 * `Identifier`	`Identifier:ARK`	`Identifier:collection number`	`Identifier:call number`	`Identifier:DOI`	`Identifier:filename`	`Identifier:IGSN number`	`Identifier:local`	`Identifier:negative`	`Identifier:OCLC number`	`Identifier:roger record`	`Identifier:sample number`	`Identifier:sequence`	
 
-* `Date:captured`	`Date:created`	`Date:issued`	`Date:modified`	`Date:other`	`Date:performance`	`Date:published`	`Begin date`	`End date`	
+* `Date:created`	`Date:issued`	`Date:other`	`Date:published`	`Begin date`	`End date`	`Date:event`	`Date:collected`	`Date:copyright`
 
 
-* `Related resource:uri`	`Related resource:description`	
+* `Related resource:type`	`Related resource:uri`	`Related resource:description`	
 
 * `Rights status`	`Jurisdiction`	`Copyright holder personal name`	`Copyright holder corporate name`	
+
+* `Other rights permission`	`Other rights permission basis`	
 
 * `Subject:conference name`	`Subject:corporate name`	`Subject:family name`	`Subject:genre`	`Subject:geographic`	`Subject:occupation`	`Subject:personal name`	`Subject:temporal`	`Subject:topic`	
 
