@@ -17,7 +17,7 @@
 
 * `Rights status`	`Jurisdiction`	`Copyright holder personal name`	`Copyright holder corporate name`	
 
-* `Other rights permission`	`Other rights permission basis`	
+* `Access Override`	`Access Override Begin Date`	`Access Override End Date`	
 
 * `Subject:conference name`	`Subject:corporate name`	`Subject:family name`	`Subject:genre`	`Subject:geographic`	`Subject:occupation`	`Subject:personal name`	`Subject:temporal`	`Subject:topic`	
 
