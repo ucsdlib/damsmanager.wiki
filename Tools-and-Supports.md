@@ -1,7 +1,10 @@
-1. #### Standard Ingest Support
-    * Excel Standard Input Stream.
-    * AT/MARC Standard Input Stream.
+1. #### Standard Ingest Forms
+    * Excel Standard Input Stream
+      Import objects in Excel format with column name, control value and files validation.
+    * AT/MARC Standard Input Stream
+      Import objects from AT/mods/MARC source.
     * RDF Edit Form
+      Edit single object with RDF.
 
 2. #### Collections Management
     * Collection Create/Edit
@@ -11,8 +14,10 @@
     * Technical metadata extraction
     * Derivatives creation/update
     * SOLR Index/Update
-    * Metadata Import
-    * Metadata Export
+    * Metadata Import/Update
+      ** RDF Import/Update
+      ** External Import
+    * RDF Export
     * Staging Ingest
 
 3. #### DAMS Statistics 
