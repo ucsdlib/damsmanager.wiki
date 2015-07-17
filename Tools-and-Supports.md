@@ -7,19 +7,19 @@
           -    To ingest: Choose the source metadata location from dams-staging, then follow the form to choose the fields from Collection Selection (if applicable), Admin Unit, Program, Copyright Status, Copyright and Jurisdiction. Check checkbox next to label Ingest metadata and files and choose the file location from dams-staging that follows. Click the Submit button to perform the batch ingest.  
           -    Pre-processing (make sure that the checkbox Ingest metadata and files is unchecked):  
                .    RDF Preview (default): Choose the source metadata location from dams-staging, then follow the form to choose the fields from Collection Selection (if applicable), Admin Unit, Program, Copyright Status, Copyright and Jurisdiction. Click the Submit button to generate the RDF/XML.   
-               .    File match: Check the radio button next to label File matchand, choose the file location from dams-staging that follows, then click the Submit button.  
-               .    File validation: Check the radio button next to label File match, and choose the file location from dams-staging that follows, then click the Submit button.  
+               .    File match: Check the radio button with label File match, choose the file location from dams-staging that follows, then click the Submit button.  
+               .    File validation: Check the radio button with label File match, and choose the file location from dams-staging that follows, then click the Submit button.  
 
     * AT/MARC Standard Input Stream  
-      Import objects from AT/mods/MARC source with pre-processing options for RDF preview, file match, and file validation.  
+      Import objects from AT/MARC source with pre-processing options for RDF preview, file match, and file validation.  
 
           URL: /damsmanager/marcModsImport.do  
           Usage:  
           -    To ingest: Choose the source metadata location from dams-staging, then follow the form to choose the fields from Collection Selection (if applicable), Admin Unit, Program, Copyright Status, Copyright and Jurisdiction. Check checkbox next to label Ingest metadata and files and choose the file location from dams-staging that follows. Click the Submit button to perform the batch ingest.  
           -    Pre-processing (make sure that the checkbox Ingest metadata and files is unchecked):  
                .    RDF Preview (default): Choose the source metadata location from dams-staging, then follow the form to choose the fields from Collection Selection (if applicable), Admin Unit, Program, Copyright Status, Copyright and Jurisdiction, click Submit button to generate the RDF/XML.   
-               .    File match: Check the radio button next to label File matchand, choose the file location from dams-staging that follows, then click the Submit button.  
-               .    File validation: Check the radio button next to label File match, and choose the file location from dams-staging that follows, then click the Submit button.  
+               .    File match: Check the radio button with label File matchand, choose the file location from dams-staging that follows, then click the Submit button.  
+               .    File validation: Check the radio button with label File match, and choose the file location from dams-staging that follows, then click the Submit button.  
 
 
     * RDF Edit Form  
@@ -36,15 +36,15 @@
 
           URL: /damsmanager/collection.do  
           Usage:   
-          -    Create new collection: Enter the collection title, choose the Collection Type, Parent Collection (if applicable), Admin Unit, and Visibility. Then click the Submit button to create the stub collection record.  
-          -    Edit existing collection: Choose the collection from the Collection Selection drop down list, then enter the new collection title, or choose other values for Collection Type, Parent Collection (if applicable), Admin Unit, and Visibility. Click the Submit button to save it.  
+          -    Create new collections: Enter the collection title, choose the Collection Type, Parent Collection (if applicable), Admin Unit, and Visibility. Then click the Submit button to create the stub collection record.  
+          -    Edit existing collections: Choose the collection from the Collection Selection drop down list, then enter the new collection title, or choose other values for Collection Type, Parent Collection (if applicable), Admin Unit, and Visibility. Click the Submit button to save it.  
 
     * Collection Release  
       Release objects in a collection for public/local access, or reverse the release.
 
           URL: /damsmanager/collectionRelease.do  
           Usage:   
-          -    Release new collection: Choose the collection from Collection Selection drop down list, select New Collection from the drop down list next to label Release As, then select the release state (public, local, curator) from the drop down list. Click the Release button to release it.    
+          -    Release new collections: Choose the collection from Collection Selection drop down list, select New Collection from the drop down list next to label Release As, then select the release state (public, local, curator) from the drop down list. Click the Release button to release it.    
           -    Merge collections: Choose the collection from Collection Selection drop down list, select Merge Collection from the drop down list next to label Release As, then select the Parent Collection form the drop down list. Click the Release button to release it.   
           -    Release One-offs: Choose the collection from Collection Selection drop down list, select value One-Offs from the drop down list next to label Release As, then click the Release button to release the object as orphans.   
 
@@ -126,7 +126,7 @@
             -    Exclude metadata in components and files.  
 
     * Staging Ingest  
-      Ingest files for simple object or restructure the files to be ingest for complex objects.
+      Ingest files for simple objects and complex objects with no descriptive metadata.  
 ![](http://library.ucsd.edu/damsmanager/images/jetl.jpg)  
 
             URL: /damsmanager/ingest.do  
