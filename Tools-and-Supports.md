@@ -103,7 +103,15 @@
             -     Replace descriptive metadata only to keep keep file properties (Not work with with RDF Validation in damsrepo).  
             -     Replace the whole record with metadata submitted.  
             -     Same predicates replacement with metadata submitted (Not work with with RDF Validation in damsrepo).  
-            -     Delete all submitted records/resources referenced by rdf:about.   
+            -     Delete all submitted records/resources referenced by rdf:about.
+
+            Note: To delete and object and the files, please include the dams:Files structures in the object record as well.
+                  To remove File(s) and it's technical metadata from an object, just need to include the dams:File structure in the RDF/XML (An empty dams:File element will be fine) For example:
+                  <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"  xmlns:dams="http://library.ucsd.edu/ontology/dams#">
+                       <dams:File rdf:about="http://library.ucsd.edu/ark:/20775/bbxxxxxxxx/1.tif></dams:File>
+                       <dams:File rdf:about="http://library.ucsd.edu/ark:/20775/bbxxxxxxxx/2.jpg></dams:File>
+                       ...
+                  </rdf:RDF>
 
       + External Import  
         With external import, authority records and collections will be lookup from the triplestore, otherwise a new object ID (ARK) will assigned if the authority record or collection doesn't exist in DAMS.
